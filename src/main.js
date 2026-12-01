@@ -161,6 +161,7 @@ function home() {
         <article class="category-tile"><span class="category-emoji">🧱</span><span class="category-count">PAPER / PURPUR</span><h3>Server plugins</h3><p>Server-side features, player tools and multiplayer systems.</p></article>
         <article class="category-tile"><span class="category-emoji">⚙️</span><span class="category-count">FABRIC</span><h3>Game mods</h3><p>Gameplay extensions and quality-of-life systems.</p></article>
         <article class="category-tile"><span class="category-emoji">🎨</span><span class="category-count">RESOURCE PACKS</span><h3>Visual upgrades</h3><p>Cleaner interfaces, textures and visual experiences.</p></article>
+        <article class="category-tile"><span class="category-emoji">🌍</span><span class="category-count">JAVA SERVERS</span><h3>Community worlds</h3><p>Survival communities, multiplayer projects and shared worlds.</p></article>
       </div>
     </section>
 
@@ -240,11 +241,14 @@ function wireSearch() {
   const empty = document.querySelector('#search-empty');
   input?.addEventListener('input', () => {
     const query = input.value.trim().toLowerCase();
+    const category = document.querySelector('.filter-chip.active')?.dataset.filter || 'all';
     let visible = 0;
     cards.forEach(card => {
-      const match = card.dataset.searchable.includes(query);
-      card.hidden = !match;
-      if (match && card.dataset.category === (document.querySelector('.filter-chip.active')?.dataset.filter || 'all')) visible++;
+      const textMatch = card.dataset.searchable.includes(query);
+      const categoryMatch = category === 'all' || card.dataset.category === category;
+      const show = textMatch && categoryMatch;
+      card.hidden = !show;
+      if (show) visible++;
     });
     if (empty) empty.hidden = visible !== 0;
   });
