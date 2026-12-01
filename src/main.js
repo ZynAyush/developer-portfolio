@@ -32,6 +32,7 @@ function sidebar(active = 'home') {
       <nav class="side-nav" aria-label="Main navigation">
         <a class="side-link ${active === 'home' ? 'active' : ''}" href="/">⌂ <span>Home</span></a>
         <a class="side-link" href="/#work">▦ <span>Projects</span></a>
+        <a class="side-link" href="https://zynayush.github.io/docs/docs/" target="_blank" rel="noreferrer">▤ <span>Documentation</span></a>
         <a class="side-link" href="/#about">◉ <span>About</span></a>
         <a class="side-link ${active === 'community' ? 'active' : ''}" href="/community/">◎ <span>Community</span></a>
         <a class="side-link" href="/#faq">? <span>FAQ</span></a>
@@ -62,14 +63,14 @@ function projectCard(project, index) {
     <article class="card reveal" data-searchable="${e([project.name, project.category, project.description, project.status].join(' ').toLowerCase())}">
       <div class="card-top"><span class="tag">${e(project.category)}</span><span class="subtle">${e(project.version)}</span></div>
       <h3>${e(project.name)}</h3><p>${e(project.description)}</p>
-      <div class="card-foot"><span>${e(project.status)}</span><a class="arrow" href="${e(project.url)}" target="_blank" rel="noreferrer" aria-label="Open ${e(project.name)}">↗</a></div>
+      <div class="card-foot"><span>${e(project.status)}</span><a class="doc-link" href="${e(project.docsUrl)}" target="_blank" rel="noreferrer">Docs ↗</a><a class="arrow" href="${e(project.url)}" target="_blank" rel="noreferrer" aria-label="Open ${e(project.name)}">↗</a></div>
     </article>`;
 }
 
 function faqItems() {
   return [
     ['What do you build?', 'Minecraft plugins, Fabric mods, Discord integrations and practical developer tools.'],
-    ['Where can I find your projects?', 'The Projects section links to the public releases and repositories available for each project.'],
+    ['Where can I find your projects?', 'Each project card links to its Modrinth listing or source repository. Use its Documentation link for installation, compatibility and usage guides.'],
     ['Can I contribute or collaborate?', 'Yes. Open an issue or discussion on GitHub with a clear description of what you have in mind.'],
     ['Where is the Discord community invite?', 'The community page is ready. A verified invite link will be added once the server invite is provided.']
   ];
