@@ -1,0 +1,8 @@
+export const projects=[
+{name:"Carpet Fake Players",category:"Paper Plugin",status:"Active development",version:"26.2",description:"Player-owned fake players for Minecraft servers, with configurable limits and player-like behavior.",url:"https://modrinth.com/plugin/playerbots"},
+{name:"DiscordConnect",category:"Fabric Mod",status:"In development",version:"26.2",description:"A modular Minecraft and Discord bridge with chat, events, account linking and server integrations.",url:"https://github.com/ZynAyush"},
+{name:"TeamLink",category:"Fabric Mod",status:"Working release",version:"26.2",description:"A team-focused Minecraft mod with in-game team management and multiplayer features.",url:"https://github.com/ZynAyush"},
+{name:"SimpleVanish",category:"Paper Plugin",status:"Published",version:"26.x",description:"A lightweight vanish plugin for Minecraft server administration.",url:"https://modrinth.com/plugin/simple-vanish"},
+{name:"Birb SMP",category:"Community",status:"Community project",version:"Java",description:"A Minecraft community with survival, trading, events and custom server experiences.",url:"https://github.com/ZynAyush"},
+{name:"J.A.R.V.I.S.",category:"Developer Tool",status:"Planning / build",version:"Local",description:"A personal development assistant concept for managing repositories, releases and project insights.",url:"https://github.com/ZynAyush"}];
+export const profile={name:"Ayush Singh",handle:"ZynAyush",bio:"I build Minecraft plugins, Fabric mods and practical developer tools. I care about clean systems, useful features and experiences that feel considered from the first click to the last interaction.",github:"https://github.com/ZynAyush",modrinth:"https://modrinth.com/user/ZynAyush"};
